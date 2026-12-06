@@ -1,0 +1,1 @@
+KEEP OPEN. The 11:54 SENT message from the sales lead went to an internal bot address (the drafting bot), asking the drafting bot to restyle a draft, so it does not count as a reply to Anke. There is still no SENT message to Anke's own address, and the only client-bound item is an unsent draft, so the 11:05 flag stays open.

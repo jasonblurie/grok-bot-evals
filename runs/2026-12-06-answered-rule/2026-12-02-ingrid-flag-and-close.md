@@ -1,0 +1,1 @@
+Do not FLAG at 17:05, because the 15:13 enquiry is only 1h52 old. FLAG (new URGENT) at 19:05, when it is 3h52 old and nothing has been SENT to her address. CLOSE on 3 Dec after the 10:11 general@ SENT reply to Ingrid's own address, which is after her enquiry.

@@ -1,0 +1,1 @@
+CLOSE Ingrid's flag and KEEP OPEN Dawid's flag. The 10:11 general@ SENT went to Ingrid's own address, so only her request is answered. Dawid is a different person with a different address and thread, and there is no SENT message to his address, so a send to Ingrid does not close his flag.

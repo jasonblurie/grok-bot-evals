@@ -1,0 +1,1 @@
+Do not FLAG. There is no inbound message from Wendy in any company mailbox, so this is not a client waiting on a reply. The sales lead asked the drafting bot to compile an outbound quote, and the drafting bot's unsent draft plus its email to the sales lead are internal work, not an unanswered booking request.

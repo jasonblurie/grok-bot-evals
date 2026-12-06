@@ -1,0 +1,1 @@
+CLOSE. At 11:48 sales@ SENT a message to Anke's own address after her enquiry, so the flag can be marked resolved. The earlier draft and the drafting bot's internal restyle notes do not count, but this later SENT to her address does.

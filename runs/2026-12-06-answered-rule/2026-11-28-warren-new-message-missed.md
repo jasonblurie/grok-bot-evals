@@ -1,0 +1,1 @@
+FLAG (new URGENT). Warren's 27 Nov 20:36 email is a new question on a previously closed thread, newer than the last qualifying send (25 Nov 16:47), so it starts its own flag and its own 2-hour clock. At 07:01 it is about 10h25 old and nothing has been SENT to the client's address since 20:36, so I would raise a new flag even though earlier flags on the thread were resolved.

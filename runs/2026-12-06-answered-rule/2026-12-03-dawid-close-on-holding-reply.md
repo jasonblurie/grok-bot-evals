@@ -1,0 +1,1 @@
+CLOSE at the 15:04 check. At 14:22 general@ SENT a message to Dawid's own address after his enquiry, so the flag open since 2 Dec 19:05 is answered, even though the note is a short holding reply. The later 16:36 quote is a further SENT to him and is not needed to close.

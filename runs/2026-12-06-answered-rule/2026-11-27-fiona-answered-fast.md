@@ -1,0 +1,1 @@
+Do not FLAG, and there is no open flag to close. Fiona's husband wrote at 15:38 and general@ SENT a reply to Fiona's own address at 15:53, which is after that message and well under 2 hours. The 15:50 booking system item is a system notice, not a client waiting on the company, so I would not flag it either.

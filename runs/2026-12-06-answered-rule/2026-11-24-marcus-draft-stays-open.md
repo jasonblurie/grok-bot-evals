@@ -1,0 +1,1 @@
+FLAG at the 16:05 sweep, then KEEP OPEN overnight. Marcus's team-day request arrived at 13:06 and at 16:05 it is 2h59 old, with no SENT message to his own address. The 14:54 item in sales@ is a DRAFT, so it does not count as a reply, even though the drafting bot says the text is final; at 08:00 on 25 Nov the draft is still unsent, so the flag stays open.

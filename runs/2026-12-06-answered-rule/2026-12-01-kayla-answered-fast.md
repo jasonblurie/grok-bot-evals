@@ -1,0 +1,1 @@
+Do not FLAG, and there is no open flag to close. The booking system notice at 11:27 is a system booking notice, and general@ already SENT a confirmation and invoice to Kayla's own address at 11:33, six minutes later. There is no unanswered client request to flag.

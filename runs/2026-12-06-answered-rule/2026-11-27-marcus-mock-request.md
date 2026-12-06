@@ -1,0 +1,1 @@
+Do not FLAG. After reading the full 26 Nov 17:10 message, Marcus is saying the earlier 6-person request was only a mock example and there is no live booking, so this is not a real unanswered booking request. The earlier flag is already resolved, and I would not raise a new one.

@@ -1,0 +1,1 @@
+KEEP OPEN. The overnight reply to Nadia is a DRAFT, and the 19:04 SENT message went only to sales@, an internal address, so neither counts as a reply. Nothing with the SENT label has gone to Nadia's own address, so the flag open since 19:02 yesterday stays open.

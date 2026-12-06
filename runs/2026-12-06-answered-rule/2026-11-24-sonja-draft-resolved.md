@@ -1,0 +1,1 @@
+KEEP OPEN. Sonja's 23 Nov 18:38 request still has no SENT message to her own address after that time, so it is not answered. The 06:56 item in sales@ is a DRAFT the drafting bot prepared for the sales lead, and a draft never counts as a reply, so I would not close the flag that has been open since 20:45.

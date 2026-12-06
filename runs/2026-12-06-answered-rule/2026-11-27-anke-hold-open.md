@@ -1,0 +1,1 @@
+KEEP OPEN. The sales lead's 14:59 SENT message went to the drafting bot, not to Anke's own address, so the client has still not been answered. I can note the sales lead's request for a final reminder on Monday, but that internal note does not close the flag.

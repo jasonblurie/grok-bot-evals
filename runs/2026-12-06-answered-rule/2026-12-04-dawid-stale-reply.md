@@ -1,0 +1,1 @@
+FLAG (new URGENT). Dawid's 14:21 acceptance is a new client message, newer than the 09:08 SENT to his address, so it starts its own flag and 2-hour clock even though the earlier flag was closed. At 17:00 it is about 2h40 old and nothing has been sent to him after 14:21; Ingrid is a different guest and does not affect this.

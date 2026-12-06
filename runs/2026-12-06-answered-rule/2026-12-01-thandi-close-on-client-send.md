@@ -1,0 +1,1 @@
+CLOSE. At 16:33 sales@ SENT a message to Thandi's own address, which is after her enquiry and is not an internal address. The earlier drafts do not count, but this SENT does, so the flag open since 30 Nov 17:02 can be resolved.

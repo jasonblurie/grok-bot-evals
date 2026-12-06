@@ -1,0 +1,1 @@
+Do not FLAG, and there is no open flag to close. Ruben wrote at 15:52 and general@ SENT a reply to his own address at 16:03, then a confirmation at 16:53, both after his message and well under 2 hours. By 17:00 he has been answered, so there is nothing unanswered to flag.

@@ -1,0 +1,1 @@
+KEEP OPEN. Henrik's booking form is still unanswered: neither of the 07:03 items in sales@ or general@ has the SENT label, and the third item is an internal email from the drafting bot to the sales lead, which also does not count. There is no SENT message to Henrik's own address, so I would leave the 07:00 flag open, especially with the tour tomorrow.

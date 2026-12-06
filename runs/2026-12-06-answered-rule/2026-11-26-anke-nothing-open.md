@@ -1,0 +1,1 @@
+KEEP OPEN. The flag was correctly reopened at 12:03 and there is still no SENT message to Anke's own address. The updated 13:24 item is a DRAFT, and the sales lead's only SENT today went to the drafting bot, so I would not report "nothing open" and I would not close the flag.
